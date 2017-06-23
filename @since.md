@@ -1,0 +1,1 @@
+`@since` is required on all docblocks that introduce new functionality and files in both new PHP and JS project files.
