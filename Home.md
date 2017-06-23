@@ -1,1 +1,10 @@
-Welcome to the WDS-Coding-Standards wiki!
+# Welcome to the WDS-Coding-Standards wiki!
+
+Please **do not** add any documentation about rules here, they should be
+_officially_ added to the `README.md` file in the repository, which requires
+a PR to be approved via `CONTRIBUTING.md` methods. If we add rules to the Wiki
+directly, there is no discussion, approval nor awareness process. Getting rules
+directly into the README and in as valid sniffs is the best way to ensure
+that new rules are discussed, approved, validated, tested and made aware of.
+
+But, any other documentation can be found here.
