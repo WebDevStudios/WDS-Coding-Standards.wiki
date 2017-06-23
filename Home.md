@@ -5,6 +5,8 @@ _officially_ added to the [README.md](https://github.com/WebDevStudios/WDS-Codin
 a PR to be approved via [CONTRIBUTING.md](https://github.com/WebDevStudios/WDS-Coding-Standards/blob/master/CONTRIBUTING.md) process. If we add rules to the Wiki
 directly, there is no discussion, approval nor awareness process. Getting rules
 directly into the README and in as valid sniffs is the best way to ensure
-that new rules are discussed, approved, validated, tested and made aware of.
+that new rules are discussed, approved, validated, tested and made aware of. This helps
+ensure that un-agreed-upon rules do not become documented and that all rules
+go through a rigorous approval process to decrease confusion and error.
 
 But, any other documentation can be found here.
