@@ -1,0 +1,1 @@
+`@author` is required on all structural docblocks.
