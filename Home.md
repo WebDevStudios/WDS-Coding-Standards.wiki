@@ -15,3 +15,15 @@ go through a rigorous approval process to decrease confusion and error._
 - [See README.md Rules](https://github.com/WebDevStudios/WDS-Coding-Standards/blob/master/README.md#rules)
 
 But, any other documentation can be found here.
+
+# Branching Structure
+
+## Release Branches
+
+Current in-development releases exist in release branches that follow `release-x.x.x` format that are _deleted_ as soon as they are released.
+
+See [Release Branches)(https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Release-Branches) for more...
+
+## `master`
+
+`master` should always be _clean_ and only get release branches merged into it.
