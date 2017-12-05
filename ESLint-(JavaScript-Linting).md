@@ -1,0 +1,79 @@
+ESLint does not have a _default_ configuration file option, so when running `eslint` you need to
+specify the config file located in this repo, `eslintrc.js`, e.g.
+
+`eslint --config=~/path/to/WDS-Coding-Standards/WebDevStudios/eslintrc.js file.js`
+
+Also if you are running eslint globally you need to install `eslint-config-wordpress` globally:
+
+`npm install -g eslint-config-wordpress`
+
+_You may need to disable your old jshint package._
+
+### Sublime
+
+The [SublimeLinter-contrib-eslint](https://github.com/roadhump/SublimeLinter-eslint) package
+can be configured to use our eslint config file by default using the settings for `eslint` below:
+
+``` json
+"linters": {
+	"eslint": {
+		"@disable": false,
+		"args": [
+			"--config=/Users/path/to/WebDevStudios/eslintrc.js",
+			"--no-eslintrc"
+		],
+		"excludes": []
+	},
+},
+```
+
+### PHPStorm
+
+Setting the eslint file in PHPStorm is easy, but you must have node and the ESLint package installed.
+Open up your settings panel and search for eslint, or navigate to the following:
+* `Languages & Frameworks > JavScript > Code Quality Tools > ESLint`
+
+![](https://i.gyazo.com/26b54154c5643476cb5164e2147c860f.png)
+
+Now set the configuration file to the file in `WebDevStudios/eslintrc.js`
+
+## ESLint (JavaScript Linting)
+
+ESLint does not have a _default_ configuration file option, so when running `eslint` you need to
+specify the config file located in this repo, `eslintrc.js`, e.g.
+
+`eslint --config=~/path/to/WDS-Coding-Standards/WebDevStudios/eslintrc.js file.js`
+
+Also if you are running eslint globally you need to install `eslint-config-wordpress` globally:
+
+`npm install -g eslint-config-wordpress`
+
+_You may need to disable your old jshint package._
+
+### Sublime
+
+The [SublimeLinter-contrib-eslint](https://github.com/roadhump/SublimeLinter-eslint) package
+can be configured to use our eslint config file by default using the settings for `eslint` below:
+
+``` json
+"linters": {
+	"eslint": {
+		"@disable": false,
+		"args": [
+			"--config=/Users/path/to/WebDevStudios/eslintrc.js",
+			"--no-eslintrc"
+		],
+		"excludes": []
+	},
+},
+```
+
+### Atom
+
+Once you get `linter-eslint` installed, you can tell it to use our custom ruleset using:
+
+![](https://cloudup.com/cq9nwuickFr+?r.png)
+
+You may have to enable this option:
+
+![](https://cloudup.com/c_vUkLklUQE+?r.png)
