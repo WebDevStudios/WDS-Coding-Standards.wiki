@@ -1,19 +1,18 @@
 # Welcome to the WDS-Coding-Standards wiki!
 
-## See README for official rules!
+## See docblocks for official rules!
 
 Please **do not** add any documentation about rules here, they should be
-_officially_ added to the [README.md](https://github.com/WebDevStudios/WDS-Coding-Standards/blob/master/README.md) file in the repository, which requires
+_officially_ added via docblocks in the linting files themselves when committing code for rules, which requires
 a PR to be approved via [CONTRIBUTING.md](https://github.com/WebDevStudios/WDS-Coding-Standards/blob/master/CONTRIBUTING.md) process. 
 
 _If we add rules to the Wiki directly, there is no discussion, approval nor awareness process. Getting rules
-directly into the README and in as valid sniffs is the best way to ensure
-that new rules are discussed, approved, validated, tested and made aware of. This helps
+directly into the repo, via docblock documentation, and in as valid sniffs is the best way to ensure
+that new rules are discussed, approved, vetted, and tested. This helps
 ensure that un-agreed-upon rules do not become documented and that all rules
 go through a rigorous approval process to decrease confusion and error._
 
-- [See README.md Rules](https://github.com/WebDevStudios/WDS-Coding-Standards/blob/master/README.md#rules)
-
+Explore the repo code for docblocks with official documentation on each rule.
 _________________
 
 [☕️ &nbsp; Installation &rarr;](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation)
