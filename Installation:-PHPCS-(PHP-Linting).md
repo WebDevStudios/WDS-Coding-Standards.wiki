@@ -1,0 +1,53 @@
+* Check if you already have `installed_paths` set by running `phpcs --config-show`
+
+#### Example output
+
+```
+$> phpcs --config-show
+installed_paths: /home/wpcs
+```
+
+### Set your installed standards path(s).
+
+```
+phpcs --config-set installed_paths /home/WDS-Coding-Standards,/home/wpcs
+```
+
+_It's important to note that you do not want to point `phpcs` to the `WebDevStudios`
+folder._
+
+### WordPress Coding Standards
+
+If you already had an installed path, just add that with a comma. Note that
+the [WordPress Coding Standards](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards)
+should be installed in separately and included in your `installed_paths`. We
+simply add WebDevStudios standards in _addition_ to WPCS.
+
+### Confirm your installation is complete
+
+```
+$ phpcs -i
+The installed coding standards are PSR1, Squiz, MySource, PSR2, Zend, PEAR, PHPCS, WebDevStudios, WordPress-Core, WordPress-VIP, WordPress-Extra, WordPress-Docs and WordPress
+```
+
+> Full list of [Configuration Options](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Configuration-Options) over at the PHP_CodeSniffer wiki.
+
+You should, at this point, be able to `phpcs --standard=WebDevStudios` and set
+`WebDevStudios` as your standard in your favorite editors.
+
+### Editor Configuration (vim)
+
+There are several `phpcs` plugins for vim, this has been tested with
+[joonty/vim-phpqa](https://github.com/joonty/vim-phpqa), but instructions for your plugin of choice shouldn't be much
+different. Installation instructions can be found on the project's GitHub page.
+
+To configure the plugin to use WDS's standards, include this in your `~/.vimrc`
+
+```
+" Enable the WDS coding standards
+let g:phpqa_codesniffer_args = "--standard=WebDevStudios -s"
+
+" Optionally disable the mess detector if you only want sniffing. MD isn't a bad idea, though.
+let g:phpqa_messdetector_autorun = 0
+let g:phpqa_codesniffer_autorun = 1
+```
