@@ -1,7 +1,9 @@
 # Installation
 
-* Clone the repo to your desired location first
-* Follow the steps below to install in your favorite editor
+1. First, clone the repo to your desired location first
+2. Follow the steps below to install different linting in your favorite editor
+
+__________________
 
 - [Installation: PHPCS (PHP Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-PHPCS-(PHP-Linting))
 - [Installation: ESLint (JavaScript Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
