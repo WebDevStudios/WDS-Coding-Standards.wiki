@@ -14,7 +14,11 @@ go through a rigorous approval process to decrease confusion and error._
 
 - [See README.md Rules](https://github.com/WebDevStudios/WDS-Coding-Standards/blob/master/README.md#rules)
 
-But, any other documentation can be found here.
+_________________
+
+[☕️ &nbsp; Installation &rarr;](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation)
+
+_______________
 
 # Branching Structure
 
