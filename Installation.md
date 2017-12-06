@@ -1,6 +1,6 @@
 # Installation
 
-1. First, clone the repo to your desired location first
+1. First, clone the repo to your desired location, e.g. `~/Standards`
 2. Follow the steps below to install different linting in your favorite editor
 
 __________________
