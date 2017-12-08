@@ -1,6 +1,6 @@
 # Installation
 
-## Install Files
+## First, install Files
 
 ### Installing Files via Composer
 
@@ -18,7 +18,7 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 
 You can also clone down WDS-Coding-Standards and WordPress Coding Standards manually by cloning each repository to a directory of our choice, e.g. `~/Utilities`.
 
-## Install the things!
+## Next, install the things!
 
 - [Installation: PHPCS (PHP Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-PHPCS-(PHP-Linting))
 - [Installation: ESLint (JavaScript Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
