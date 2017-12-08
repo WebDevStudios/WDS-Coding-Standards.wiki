@@ -12,9 +12,11 @@ This will pull in the latest tagged release of the WDS Coding Standards, as well
 
 `~/.composer/vendor`
 
-To add those standards to your global list:
+### To add those standards to your global list:
 
 `cd ~/.composer/vendor && phpcs --config-set installed_paths ${PWD}/wp-coding-standards/wpcs,${PWD}/webdevstudios/wds-coding-standards/WebDevStudios`
+
+### Verify the global standards
 
 Type `phpcs -i`
 
