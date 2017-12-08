@@ -1,6 +1,6 @@
 # Installation
 
-## First, install Files
+## Composer
 
 ### 1) Installing Files via Composer
 
@@ -24,7 +24,7 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 
 `The installed coding standards are MySource, PEAR, PSR1, PSR2, Squiz, Zend, WordPress, WordPress-Core, WordPress-Docs, WordPress-Extra, WordPress-VIP and WebDevStudios`
 
-### Alternatively installing files manually
+## Alternatively installing files manually (Stand Alone)
 
 You can also clone down WDS-Coding-Standards and WordPress Coding Standards manually by cloning each repository to a directory of our choice, e.g. `~/Utilities`.
 
