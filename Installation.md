@@ -6,7 +6,7 @@
 
 If you have Composer on your machine, you can install the WDS Coding Standards and all of its dependencies globally by running: 
 
-`composer require global webdevstudios/wds-coding-standards` 
+`composer global require webdevstudios/wds-coding-standards` 
 
 This will pull in the latest tagged release of the WDS Coding Standards, as well as the version of the WordPress Coding Standards and PHP Code Sniffer that it requires. By default, globally-installed Composer packages are stored in your home directory under: 
 
