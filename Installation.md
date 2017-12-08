@@ -26,7 +26,7 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 
 ## Stand Alone
 
-Using `git`, you would clon the [WDS Coding Standards](git@github.com:WebDevStudios/WDS-Coding-Standards.git) and [WordPress Coding Standards](git@github.com:WordPress-Coding-St) repositories into a directory of our choice, e.g. `~/Utilities` on your local machine. Then, point PHPCS at those directories...
+Using `git`, you would clone the [WDS Coding Standards](git@github.com:WebDevStudios/WDS-Coding-Standards.git) and [WordPress Coding Standards](git@github.com:WordPress-Coding-St) repositories into a directory of our choice, e.g. `~/Utilities` on your local machine. Then, point PHPCS at those directories...
 
 - [Stand Alone Install: PHPCS (PHP Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-PHPCS-(PHP-Linting))
 
