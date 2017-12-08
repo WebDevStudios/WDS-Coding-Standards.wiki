@@ -10,7 +10,7 @@ This will pull in the latest tagged release of the WDS Coding Standards, as well
 
 After running the command, you should see WDS Coding Standards, WordPress Coding Standards, and PHPCS all installed via that directory, and from there, you can complete the steps of configuring the installed paths as described in the PHPCS installation article below.
 
-# Alternatively installing files manually
+## Alternatively installing files manually
 
 You can also clone down WDS-Coding-Standards and WordPress Coding Standards manually by cloning each repository to a directory of our choice, e.g. `~/Utilities`.
 
