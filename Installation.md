@@ -2,7 +2,7 @@
 
 ## First, install Files
 
-### Installing Files via Composer
+### 1) Installing Files via Composer
 
 If you have Composer on your machine, you can install the WDS Coding Standards and all of its dependencies globally by running: 
 
@@ -12,11 +12,11 @@ This will pull in the latest tagged release of the WDS Coding Standards, as well
 
 `~/.composer/vendor`
 
-### To add those standards to your global list:
+### 2) To add those standards to your global list:
 
 `cd ~/.composer/vendor && phpcs --config-set installed_paths ${PWD}/wp-coding-standards/wpcs,${PWD}/webdevstudios/wds-coding-standards/WebDevStudios`
 
-### Verify the global standards
+### 3) Verify the global standards
 
 Type `phpcs -i`
 
