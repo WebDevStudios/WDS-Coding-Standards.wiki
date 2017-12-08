@@ -24,6 +24,31 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 
 `The installed coding standards are MySource, PEAR, PSR1, PSR2, Squiz, Zend, WordPress, WordPress-Core, WordPress-Docs, WordPress-Extra, WordPress-VIP and WebDevStudios`
 
+### 4) Configure Your Editor/IDE
+
+#### VSCode 
+
+- Install the [PHPCS Extension](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)
+- Add this line to your user settings: `"phpcs.standard": "WebDevStudios"`
+
+#### Sublime Text
+
+- Install the [PHPCS package](https://packagecontrol.io/packages/Phpcs)
+- Add these lines to `phpcs.sublime-settings`: 
+```json
+"phpcs_additional_args": {
+        "--standard": "WebDevStudios",
+        "-n": ""
+},
+```
+#### PhpStorm/WebStorm/IntelliJ
+
+- Enable PHP Code Sniffer Validation
+- Choose "WebDevStudios" from the dropdown
+- Click "Apply"
+
+![screenshot](https://dl.dropbox.com/s/31ih63lfccfe32o/Screenshot%202017-12-08%2016.26.07.png?dl=0)
+
 ## Stand Alone
 
 Using `git`, you would clone the [WDS Coding Standards](https://github.com/WebDevStudios/WDS-Coding-Standards) and [WordPress Coding Standards](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards/tree/master) repositories into a directory of our choice, e.g. `~/Utilities` on your local machine. Then, point PHPCS at those directories...
