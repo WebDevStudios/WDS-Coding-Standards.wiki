@@ -20,7 +20,7 @@ This will pull in the latest tagged release of the WDS Coding Standards, as well
 
 Type `phpcs -i`
 
-After running the command, you should see WDS Coding Standards, WordPress Coding Standards, and PHPCS all installed via that directory, and from there, you can complete the steps of configuring the installed paths as described in the PHPCS installation article below.
+After running the command, you should see WDS Coding Standards, WordPress Coding Standards:
 
 `The installed coding standards are MySource, PEAR, PSR1, PSR2, Squiz, Zend, WordPress, WordPress-Core, WordPress-Docs, WordPress-Extra, WordPress-VIP and WebDevStudios`
 
