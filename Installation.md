@@ -12,6 +12,10 @@ This will pull in the latest tagged release of the WDS Coding Standards, as well
 
 `~/.composer/vendor`
 
+To add those standards to your global list:
+
+`cd ~/.composer/vendor && phpcs --config-set installed_paths ${PWD}/wp-coding-standards/wpcs,${PWD}/webdevstudios/wds-coding-standards/WebDevStudios`
+
 After running the command, you should see WDS Coding Standards, WordPress Coding Standards, and PHPCS all installed via that directory, and from there, you can complete the steps of configuring the installed paths as described in the PHPCS installation article below.
 
 ### Alternatively installing files manually
