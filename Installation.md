@@ -24,9 +24,9 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 
 `The installed coding standards are MySource, PEAR, PSR1, PSR2, Squiz, Zend, WordPress, WordPress-Core, WordPress-Docs, WordPress-Extra, WordPress-VIP and WebDevStudios`
 
-## Alternatively installing files manually (Stand Alone)
+## Stand Alone
 
-You can also clone down WDS-Coding-Standards and WordPress Coding Standards manually by cloning each repository to a directory of our choice, e.g. `~/Utilities`.
+Using `git`, you would clone down WDS-Coding-Standards and WordPress Coding Standards repositories to a directory of our choice, e.g. `~/Utilities`. Then, point PHPCS at those directories. 
 
 - [Stand Alone Install: PHPCS (PHP Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-PHPCS-(PHP-Linting))
 
