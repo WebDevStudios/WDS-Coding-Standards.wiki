@@ -1,3 +1,5 @@
+Also see [Release Procedures](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Release-Procedures)
+
 # Where to start
 
 The latest release branch in the repository e.g. `release-x.x` (there should be only one) should be the right branch to start off from e.g. `git checkout release-x.x && git checkout -b my-change`. If there are more than one release branches, an old one is still around, and once a release is merged in, the branch should have been deleted and we need to clean it up.
