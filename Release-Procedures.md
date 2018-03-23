@@ -7,7 +7,7 @@
 When you create a release branch, the first thing you should do is bump the versions and start a release PR into master. Then, copy and paste the code below into the details of the release, and do these things:
 
 ```
-- [x] Bump Plugin Versions
+- [ ] Bump Plugin Versions
 - [ ] Update change log in `README.md`
 - [ ] Update `composer.json` version
 - [ ] Update `dist` in `composer.json`
