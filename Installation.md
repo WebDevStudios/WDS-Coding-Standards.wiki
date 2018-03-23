@@ -2,6 +2,23 @@
 
 ## Composer
 
+### Updating
+
+In your `$HOME` folder run `composer global update` and you should see something like:
+
+```sh
+./aubreypwd  〉〉〉$ composer global update
+Changed current directory to /Users/aubreypwd/.composer
+Loading composer repositories with package information
+Updating dependencies (including require-dev)
+Package operations: 0 installs, 3 updates, 0 removals
+  - Updating squizlabs/php_codesniffer (3.1.1 => 3.2.3): Downloading (100%)
+  - Updating wp-coding-standards/wpcs (0.14.0 => 0.14.1): Downloading (100%)
+  - Updating webdevstudios/wds-coding-standards (1.1 => 1.1.1): Downloading (100%)
+Writing lock file
+Generating autoload files
+```
+
 ### 1) Installing Files via Composer
 
 If you have Composer on your machine, you can install the WDS Coding Standards and all of its dependencies globally by running: 
