@@ -19,6 +19,8 @@ Writing lock file
 Generating autoload files
 ```
 
+__________________________
+
 ### 1) Installing Files via Composer
 
 If you have Composer on your machine, you can install the WDS Coding Standards and all of its dependencies globally by running: 
