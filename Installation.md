@@ -72,6 +72,73 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 
 ![screenshot](https://dl.dropbox.com/s/31ih63lfccfe32o/Screenshot%202017-12-08%2016.26.07.png?dl=0)
 
+#### vim
+
+`vim` has several methods of adding PHPCS support. These instructions will apply
+to using [vim-phpqa](https://github.com/joonty/vim-phpqa), however there are
+alternatives like Syntastic and Neomake (for Neovim) if you prefer. Talk to
+zachother if you want some guidance with either of those. Also note that phpqa
+should work fine with Neovim as well as vanilla vim.
+
+##### Installation
+
+Install `vim-phpqa` - the easiest way is if you have `Vundle` or `vim-plug`; in
+your `.vimrc` (or `init.vim`):
+
+```vim
+" Vundle
+Plugin 'joonty/vim-phpqa'
+
+" vim-plug
+Plug 'joonty/vim-phpqa'
+```
+
+*Note*: The `phpqa` README suggests using `Bundle 'joony/vim-phpqa'`, however,
+when I was working on this with Ben we needed to use `Plugin` instead for
+Vundle, YMMV.
+
+Then, source your config file and run the plugin installer:
+
+```
+:source %
+:PluginInstall // Vundle
+:PlugInstall // vim-plug
+```
+
+##### Configuration
+
+Next you need to configure PHPQA. In your vim configuration file:
+
+```vim
+let g:phpqa_php_cmd='/path/to/phpcs'
+let g:phpqa_codesniffer_args = '--standard=WebDevStudios'
+```
+
+Now, open a `php` file and try it out:
+
+```
+:Phpcs
+```
+
+If it works, and your PHP file has issues, you should see the location window
+open with errors from phpcs. If you don't see the location window, there's a
+chance something has gone wrong. To see the error output, manually open the
+location window with `:lopen`.
+
+Once it's all working, you _should_ be able to add this to your vim config
+
+```vim
+let g:phpqa_codesniffer_autorun = 1
+```
+
+to automatically run PHPCS on write, however, when testing this with Ben PHPCS
+was not running automatically. If you have this issue, you can create an
+autocommand to do PHPCS for you:
+
+```vim
+autocmd BufWritePost *.php Phpcs
+```
+
 ## Stand Alone
 
 Using `git`, you would clone the [WDS Coding Standards](https://github.com/WebDevStudios/WDS-Coding-Standards) and [WordPress Coding Standards](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards/tree/master) repositories into a directory of our choice, e.g. `~/Utilities` on your local machine. Then, point PHPCS at those directories...
