@@ -33,11 +33,13 @@ This will pull in the latest tagged release of the WDS Coding Standards, as well
 
 ##### Staying Up To Date
 
-You can easily update these standards by typing: `cd ~ && composer update`
+You can easily update these standards by typing: `cd ~/.composer && composer update`
 
-#### 2) To add those standards to your global list:
+#### 2) To add those standards to your global list for `phpcs`:
 
-`cd ~/.composer/vendor && phpcs --config-set installed_paths ${PWD}/wp-coding-standards/wpcs,${PWD}/webdevstudios/wds-coding-standards/WebDevStudios`
+```bash
+cd ~/.composer/vendor && phpcs --config-set installed_paths ${PWD}/wp-coding-standards/wpcs,${PWD}/webdevstudios/wds-coding-standards/WebDevStudios
+```
 
 #### 3) Verify the global standards
 
@@ -47,7 +49,12 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 
 `The installed coding standards are MySource, PEAR, PSR1, PSR2, Squiz, Zend, WordPress, WordPress-Core, WordPress-Docs, WordPress-Extra, WordPress-VIP and WebDevStudios`
 
-#### 4) Configure Your Editor/IDE
+#### 4) Install the `eslint` custom ruleset:
+
+```bash
+cd ~/.composer/vendor && npm install -g "${PWD}/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios"
+```
+#### 5) Configure Your Editor/IDE
 
 #### VSCode 
 
@@ -64,6 +71,11 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
         "-n": ""
 },
 ```
+
+If you want to use composer's `phpcs` version, add e.g.:
+
+![](https://camo.githubusercontent.com/448f8aba00b160eb91bb59305c50b65bc592978b/687474703a2f2f6175627265792e70772f642f323031382f4e70706a4938537365782e706e67)
+
 #### PhpStorm/WebStorm/IntelliJ
 
 - Enable PHP Code Sniffer Validation
