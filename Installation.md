@@ -4,17 +4,17 @@
 
 ### Updating
 
-In your `$HOME` folder run `composer global update` and you should see something like:
+In your `$HOME` folder run `composer global update "webdevstudios/wds-coding-standards"` and you should see something like:
 
 ```sh
-./aubreypwd  〉〉〉$ composer global update
+./aubreypwd  〉〉〉$ composer global update "webdevstudios/wds-coding-standards"
 Changed current directory to /Users/aubreypwd/.composer
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
 Package operations: 0 installs, 3 updates, 0 removals
-  - Updating squizlabs/php_codesniffer (3.1.1 => 3.2.3): Downloading (100%)
-  - Updating wp-coding-standards/wpcs (0.14.0 => 0.14.1): Downloading (100%)
-  - Updating webdevstudios/wds-coding-standards (1.1 => 1.1.1): Downloading (100%)
+  - Updating squizlabs/php_codesniffer (x.x.x => x.x.x): Downloading (100%)
+  - Updating wp-coding-standards/wpcs (x.x.x => x.x.x): Downloading (100%)
+  - Updating webdevstudios/wds-coding-standards (x.x.x => x.x.x): Downloading (100%)
 Writing lock file
 Generating autoload files
 ```
@@ -25,7 +25,7 @@ Generating autoload files
 
 If you have Composer on your machine, you can install the WDS Coding Standards and all of its dependencies globally by running: 
 
-`composer global require webdevstudios/wds-coding-standards` 
+`composer global require "webdevstudios/wds-coding-standards"` 
 
 This will pull in the latest tagged release of the WDS Coding Standards, as well as the version of the WordPress Coding Standards and PHP Code Sniffer that it requires. By default, globally-installed Composer packages are stored in your home directory under: 
 
