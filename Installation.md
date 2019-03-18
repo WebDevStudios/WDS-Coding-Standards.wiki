@@ -4,10 +4,10 @@
 
 ### Updating
 
-In your `$HOME` folder run `composer global update "webdevstudios/wds-coding-standards"` and you should see something like:
+In your `cd $HOME` folder run `composer global update` and you should see something like:
 
 ```sh
-./aubreypwd  〉〉〉$ composer global update "webdevstudios/wds-coding-standards"
+./aubreypwd  〉〉〉$ composer global update
 Changed current directory to /Users/aubreypwd/.composer
 Loading composer repositories with package information
 Updating dependencies (including require-dev)
@@ -33,7 +33,7 @@ This will pull in the latest tagged release of the WDS Coding Standards, as well
 
 ##### Staying Up To Date
 
-You can easily update these standards by typing: `cd ~/.composer && composer update`
+You can easily update these standards by typing: `composer global update`
 
 #### 2) To add those standards to your global list for `phpcs`:
 
@@ -52,7 +52,7 @@ After running the command, you should see WDS Coding Standards, WordPress Coding
 #### 4) Install the `eslint` custom ruleset:
 
 ```bash
-cd ~/.composer/vendor && npm install -g "${PWD}/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios"
+npm install -g "~/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios"
 ```
 #### 5) Configure Your Editor/IDE
 
