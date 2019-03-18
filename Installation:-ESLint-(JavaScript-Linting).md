@@ -9,6 +9,16 @@ Also if you are running eslint globally you need to install `eslint-config-wordp
 
 _You may need to disable your old jshint package._
 
+##### Install our custom eslint package (required)
+
+```bash
+cd ~/.composer/vendor && npm install -g "${PWD}/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios"
+```
+
+This installs our custom eslint rules.
+
+___________
+
 ### Sublime
 
 The [SublimeLinter-contrib-eslint](https://github.com/roadhump/SublimeLinter-eslint) package
