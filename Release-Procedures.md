@@ -13,8 +13,9 @@ When you create a release branch, the first thing you should do is bump the vers
 - [ ] Update `composer.json` version
 - [ ] Update `dist` in `composer.json`
 - [ ] Convert any `@since NEXT`
+- [ ] Get PR approval from Director of Engineering
+- [ ] Merge release PR into `master`
 - [ ] Tag release
 - [ ] Copy change log deets to release
-- [ ] Merge release PR into `master`
 - [ ] Make post/update Slack
 ```
