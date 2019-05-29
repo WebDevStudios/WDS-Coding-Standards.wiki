@@ -1,6 +1,6 @@
 # Create a Release Branch
 
-1. First fork `master` and create a release branch, e.g. `release-x.x.x`
+1. First fork `master` and create a release branch, e.g. `release-x.x.x` or `release-next`
 2. Do your work there or merge things into that release branch **never update `master`**
 3. When the release branch is ready, merge it into master (follow below steps) upon proper approval
 
