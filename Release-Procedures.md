@@ -10,12 +10,11 @@ When you create a release branch, the first thing you should do is bump the vers
 - [ ] Ensure release is tested in common Editors (and add Labels accordingly)
 - [ ] Bump Plugin Versions
 - [ ] Update change log in `README.md`
-- [ ] Update `composer.json` version
-- [ ] Update `dist` in `composer.json`
 - [ ] Convert any `@since NEXT`
 - [ ] Get PR approval from Director of Engineering
 - [ ] Merge release PR into `master`
 - [ ] Tag release
 - [ ] Copy change log deets to release
+- [ ] Update on packagist.org
 - [ ] Make post/update Slack
 ```
