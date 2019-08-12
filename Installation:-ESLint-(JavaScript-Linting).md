@@ -21,7 +21,7 @@ ___________
 
 ### VSCode
 - Install the [ESLint Extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-- Add the following to your user settings:
+- Add the following to your user settings (make sure to update your path to point at your Users directory):
 
 ```json
   "eslint.options": {
