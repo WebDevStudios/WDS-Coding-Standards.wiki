@@ -65,24 +65,11 @@ npm install -g "~/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStud
 
 **ESLint**
 
-- Install the [ESLint Extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-- Add the following to your user settings:
-
-```json
-  "eslint.options": {
-    "configFile": "/Users/gregrickaby/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios/index.js",
-    "maxWarnings": "500",
-    "ignorePattern": ["/node_modules/*", "*.min.js"]
-  },
-  "eslint.autoFixOnSave": false,
-  "prettier.eslintIntegration": true,
-  "[javascript]": {
-    "editor.formatOnSave": false,
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
-```
+- See [JavaScript Linting](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
 
 #### Sublime Text
+
+**PHPCS**
 
 - Install the [PHPCS package](https://packagecontrol.io/packages/Phpcs)
 - Add these lines to `phpcs.sublime-settings`: 
@@ -97,13 +84,23 @@ If you want to use composer's `phpcs` version, add e.g.:
 
 ![](https://camo.githubusercontent.com/448f8aba00b160eb91bb59305c50b65bc592978b/687474703a2f2f6175627265792e70772f642f323031382f4e70706a4938537365782e706e67)
 
+**ESLint**
+
+- See [JavaScript Linting](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
+
 #### PhpStorm/WebStorm/IntelliJ
+
+**PHCS**
 
 - Enable PHP Code Sniffer Validation
 - Choose "WebDevStudios" from the dropdown
 - Click "Apply"
 
 ![screenshot](https://dl.dropbox.com/s/31ih63lfccfe32o/Screenshot%202017-12-08%2016.26.07.png?dl=0)
+
+**ESLint**
+
+- See [JavaScript Linting](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
 
 #### vim
 
