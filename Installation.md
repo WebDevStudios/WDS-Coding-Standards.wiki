@@ -58,8 +58,29 @@ npm install -g "~/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStud
 
 #### VSCode 
 
+**PHPCS**
+
 - Install the [PHPCS Extension](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs)
 - Add this line to your user settings: `"phpcs.standard": "WebDevStudios"`
+
+**ESLint**
+
+- Install the [ESLint Extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+- Add the following to your user settings:
+
+```json
+  "eslint.options": {
+    "configFile": "/Users/gregrickaby/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios/index.js",
+    "maxWarnings": "500",
+    "ignorePattern": ["/node_modules/*", "*.min.js"]
+  },
+  "eslint.autoFixOnSave": false,
+  "prettier.eslintIntegration": true,
+  "[javascript]": {
+    "editor.formatOnSave": false,
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+```
 
 #### Sublime Text
 
