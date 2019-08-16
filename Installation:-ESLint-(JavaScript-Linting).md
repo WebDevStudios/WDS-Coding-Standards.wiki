@@ -1,3 +1,7 @@
+### Install eslint
+
+`npm install -g eslint@5.16.0`
+
 ESLint does not have a _default_ configuration file option, so when running `eslint` you need to
 specify the config file located in this repo, `eslintrc.js`, e.g.
 
