@@ -9,7 +9,7 @@ specify the config file located in this repo, `eslintrc.js`, e.g.
 
 Also if you are running eslint globally you need to install `eslint-config-wordpress` globally:
 
-`npm install -g git://git@github.com:WordPress-Coding-Standards/eslint-config-wordpress.git`
+`npm install -g eslint-config-wordpress`
 
 _You may need to disable your old jshint package._
 
