@@ -1,27 +1,15 @@
-### Install eslint
+### Install ESLint globally (required)
 
-`npm install -g eslint@5.16.0`
+`npm install -g eslint@5.16.0 eslint-config-wordpress`
 
-ESLint does not have a _default_ configuration file option, so when running `eslint` you need to
-specify the config file located in this repo, `eslintrc.js`, e.g.
-
-`eslint --config=~/path/to/WDS-Coding-Standards/WebDevStudios/eslintrc.js file.js`
-
-Also if you are running eslint globally you need to install `eslint-config-wordpress` globally:
-
-`npm install -g eslint-config-wordpress`
-
-_You may need to disable your old jshint package._
-
-### Install our custom eslint package (required)
+### Install our custom ESLint package (required)
 
 ```bash
 cd ~/.composer/vendor && npm install -g "${PWD}/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios"
 ```
-
-This installs our custom eslint rules.
-
 ___________
+
+## Configure your favorite code editor to lint in realtime:
 
 ### VSCode
 - Install the [ESLint Extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
