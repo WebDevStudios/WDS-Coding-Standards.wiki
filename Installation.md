@@ -2,7 +2,9 @@
 
 ## Prerequisite
 
-You'll need to have Composer installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official download instructions](https://getcomposer.org/download/).
+You'll need to have [Composer](https://getcomposer.org/) installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official download instructions](https://getcomposer.org/download/).
+
+There's also a [YouTube playlist](https://www.youtube.com/playlist?list=PLa_Xqm9JWuydw6f1yBSlrkWQZHJA3P9jA) which walks you through the process of installing Coding Standards.
 
 ## 1) Get WDS Coding Standards
 
