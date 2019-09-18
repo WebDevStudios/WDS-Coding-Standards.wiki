@@ -10,6 +10,8 @@ If you get stuck, feel free to reach out to either Aubrey Portwood or Greg Ricka
 
 You'll need to have [Composer](https://getcomposer.org/) installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official download instructions](https://getcomposer.org/download/).
 
+# Installation Instructions
+
 ## 1) Get WDS Coding Standards
 
 In your terminal: 
