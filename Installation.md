@@ -1,10 +1,14 @@
 # Installation
 
+At WebDevStudios, you're required to lint code in your code editor using our Coding Standards (which are based off WordPress Coding Standards). Our CI pipeline also lints your code at deployment time, so if your code wasn't linted in your editor, it will fail.
+
+There are a couple of resources available to help you get started, including a comprehensive [blog post](https://webdevstudios.com/2017/04/06/lint-code-like-boss/), and [YouTube playlist](https://www.youtube.com/playlist?list=PLa_Xqm9JWuydw6f1yBSlrkWQZHJA3P9jA) which walks you through the process of installing Coding Standards.
+
+If you get stuck, feel free to reach out to either Aubrey Portwood or Greg Rickaby.
+
 ## Prerequisite
 
 You'll need to have [Composer](https://getcomposer.org/) installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official download instructions](https://getcomposer.org/download/).
-
-There's also a [YouTube playlist](https://www.youtube.com/playlist?list=PLa_Xqm9JWuydw6f1yBSlrkWQZHJA3P9jA) which walks you through the process of installing Coding Standards.
 
 ## 1) Get WDS Coding Standards
 
