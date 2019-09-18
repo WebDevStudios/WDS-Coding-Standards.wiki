@@ -1,6 +1,6 @@
 # Installation
 
-At WebDevStudios, you're required to lint code in your code editor using our Coding Standards (which are based off WordPress Coding Standards). Our CI pipeline also lints your code at deployment time, so if your code wasn't linted in your editor, it will fail.
+At WebDevStudios, you're required to lint code in your code editor using our Coding Standards (which are based off [WordPress Coding Standards](https://codex.wordpress.org/WordPress_Coding_Standards)). Our CI pipeline also lints your code at build time, so if your code wasn't linted in your editor? It will fail, and you'll have to go back through and check your work.
 
 There are a couple of resources available to help you get started, including a comprehensive [blog post](https://webdevstudios.com/2017/04/06/lint-code-like-boss/), and [YouTube playlist](https://www.youtube.com/playlist?list=PLa_Xqm9JWuydw6f1yBSlrkWQZHJA3P9jA) which walks you through the process of installing Coding Standards.
 
