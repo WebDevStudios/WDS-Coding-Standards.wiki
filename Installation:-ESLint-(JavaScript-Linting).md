@@ -22,7 +22,6 @@ ___________
     "ignorePattern": ["/node_modules/*", "*.min.js"]
   },
   "eslint.autoFixOnSave": false,
-  "prettier.eslintIntegration": true,
   "[javascript]": {
     "editor.formatOnSave": false,
     "editor.defaultFormatter": "esbenp.prettier-vscode"
