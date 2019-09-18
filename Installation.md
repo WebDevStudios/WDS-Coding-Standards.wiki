@@ -10,12 +10,6 @@ If you get stuck, feel free to reach out to either Aubrey Portwood or Greg Ricka
 
 You'll need to have [Composer](https://getcomposer.org/) installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official instructions](https://getcomposer.org/doc/00-intro.md).
 
-Note: make sure Composer's `vendor/bin` is added to your path!
-
-```bash
-export PATH=$PATH:$HOME/.composer/vendor/bin
-```
-
 # Installation Instructions
 
 ## 1) Get WDS Coding Standards
@@ -32,6 +26,14 @@ _Note: globally-installed Composer packages are stored in your home directory un
 
 ```bash
 cd ~/.composer/vendor && phpcs --config-set installed_paths ${PWD}/wp-coding-standards/wpcs,${PWD}/webdevstudios/wds-coding-standards/WebDevStudios
+```
+
+If you get an error, you may need to add Composer's `vendor/bin` to your PATH:
+
+```bash
+###.bashrc or .zshrc file
+
+export PATH=$PATH:$HOME/.composer/vendor/bin
 ```
 
 ## 3) Verify the global PHPCS standards
