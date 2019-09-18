@@ -1,62 +1,45 @@
 # Installation
 
-## Composer
+## Prerequisite
 
-### Updating
+You'll need to have Composer installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official download instructions](https://getcomposer.org/download/).
 
-In your `cd $HOME` folder run `composer global update` and you should see something like:
+## 1) Get WDS Coding Standards
 
-```sh
-./aubreypwd  〉〉〉$ composer global update
-Changed current directory to /Users/aubreypwd/.composer
-Loading composer repositories with package information
-Updating dependencies (including require-dev)
-Package operations: 0 installs, 3 updates, 0 removals
-  - Updating squizlabs/php_codesniffer (x.x.x => x.x.x): Downloading (100%)
-  - Updating wp-coding-standards/wpcs (x.x.x => x.x.x): Downloading (100%)
-  - Updating webdevstudios/wds-coding-standards (x.x.x => x.x.x): Downloading (100%)
-Writing lock file
-Generating autoload files
+In your terminal: 
+
+```bash
+composer global require "webdevstudios/wds-coding-standards"
 ```
 
-### Installing
+_Note: globally-installed Composer packages are stored in your home directory under: `~/.composer/vendor`_
 
-#### 1) Installing Files via Composer
-
-If you have Composer on your machine, you can install the WDS Coding Standards and all of its dependencies globally by running: 
-
-`composer global require "webdevstudios/wds-coding-standards"` 
-
-This will pull in the latest tagged release of the WDS Coding Standards, as well as the version of the WordPress Coding Standards and PHP Code Sniffer that it requires. By default, globally-installed Composer packages are stored in your home directory under: 
-
-`~/.composer/vendor`
-
-##### Staying Up To Date
-
-You can easily update these standards by typing: `composer global update`
-
-#### 2) To add those standards to your global list for `phpcs`:
+## 2) Register our standards with `PHPCS`:
 
 ```bash
 cd ~/.composer/vendor && phpcs --config-set installed_paths ${PWD}/wp-coding-standards/wpcs,${PWD}/webdevstudios/wds-coding-standards/WebDevStudios
 ```
 
-#### 3) Verify the global standards
+## 3) Verify the global PHPCS standards
 
-Type `phpcs -i`
+```bash
+phpcs -i
+````
 
-After running the command, you should see WDS Coding Standards, WordPress Coding Standards:
+You should see both the WDS Coding Standards a WordPress Coding Standards:
 
-`The installed coding standards are MySource, PEAR, PSR1, PSR2, Squiz, Zend, WordPress, WordPress-Core, WordPress-Docs, WordPress-Extra, WordPress-VIP and WebDevStudios`
+```bash
+The installed coding standards are MySource, PEAR, PSR1, PSR2, Squiz, Zend, WordPress, WordPress-Core, WordPress-Docs, WordPress-Extra, WordPress-VIP and WebDevStudios
+```
 
-#### 4) Install the `eslint` custom ruleset:
+## 4) Install the `ESLint` ruleset:
 
 ```bash
 npm install -g "~/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStudios/eslint-plugin-webdevstudios"
 ```
-#### 5) Configure Your Editor/IDE
+## 5) Configure Your Code Editor/IDE
 
-#### VSCode 
+### VSCode 
 
 **PHPCS**
 
@@ -67,7 +50,7 @@ npm install -g "~/.composer/vendor/webdevstudios/wds-coding-standards/WebDevStud
 
 - See [JavaScript Linting](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
 
-#### Sublime Text
+### Sublime Text
 
 **PHPCS**
 
@@ -88,7 +71,7 @@ If you want to use composer's `phpcs` version, add e.g.:
 
 - See [JavaScript Linting](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
 
-#### PhpStorm/WebStorm/IntelliJ
+### PhpStorm/WebStorm/IntelliJ
 
 **PHCS**
 
@@ -102,7 +85,7 @@ If you want to use composer's `phpcs` version, add e.g.:
 
 - See [JavaScript Linting](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
 
-#### vim
+### vim
 
 `vim` has several methods of adding PHPCS support. These instructions will apply
 to using [vim-phpqa](https://github.com/joonty/vim-phpqa), however there are
@@ -110,7 +93,7 @@ alternatives like Syntastic and Neomake (for Neovim) if you prefer. Talk to
 zachother if you want some guidance with either of those. Also note that phpqa
 should work fine with Neovim as well as vanilla vim.
 
-##### Installation
+#### Installation
 
 Install `vim-phpqa` - the easiest way is if you have `Vundle` or `vim-plug`; in
 your `.vimrc` (or `init.vim`):
@@ -178,3 +161,24 @@ Using `git`, you would clone the [WDS Coding Standards](https://github.com/WebDe
 ## Later, install ESLint and SassLint
 - [Installation: ESLint (JavaScript Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-ESLint-(JavaScript-Linting))
 - [Installation: SassLint (SCSS Linting)](https://github.com/WebDevStudios/WDS-Coding-Standards/wiki/Installation:-SassLint-(SCSS-Linting))
+
+## Update WDS Coding Standards
+
+```bash
+composer global update
+```
+
+and you should see something like:
+
+```sh
+./aubreypwd  〉〉〉$ composer global update
+Changed current directory to /Users/aubreypwd/.composer
+Loading composer repositories with package information
+Updating dependencies (including require-dev)
+Package operations: 0 installs, 3 updates, 0 removals
+  - Updating squizlabs/php_codesniffer (x.x.x => x.x.x): Downloading (100%)
+  - Updating wp-coding-standards/wpcs (x.x.x => x.x.x): Downloading (100%)
+  - Updating webdevstudios/wds-coding-standards (x.x.x => x.x.x): Downloading (100%)
+Writing lock file
+Generating autoload files
+```
