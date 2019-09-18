@@ -8,7 +8,13 @@ If you get stuck, feel free to reach out to either Aubrey Portwood or Greg Ricka
 
 ## Prerequisite
 
-You'll need to have [Composer](https://getcomposer.org/) installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official download instructions](https://getcomposer.org/download/).
+You'll need to have [Composer](https://getcomposer.org/) installed. Composer is a PHP package manager, and will clone our coding standards. If you're on a Mac and have Homebrew it's as easy as: `brew install composer`. Otherwise, follow the [official instructions](https://getcomposer.org/doc/00-intro.md).
+
+Note: make sure Composer's `vendor/bin` is added to your path!
+
+```bash
+export PATH=$PATH:$HOME/.composer/vendor/bin
+```
 
 # Installation Instructions
 
